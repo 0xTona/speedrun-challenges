@@ -14,9 +14,6 @@ Các liên kết Etherscan mở trực tiếp trang hợp đồng trên **Ethere
 | [Dice Game](challenge-dice-game/) | [Xúc xắc](https://challenge-dice-game-gray.vercel.app/dice) | [RiggedRoll](https://sepolia.etherscan.io/address/0xca909c417c7b5ecd76db4df452116060b0be28ae) | [DiceGame](https://sepolia.etherscan.io/address/0xe767206bc38103041486fbf68561bf4f64d9b25a) |
 | [DEX](challenge-dex/) | [Đổi ETH và BAL](https://challenge-dex-one-omega.vercel.app/dex) | [DEX](https://sepolia.etherscan.io/address/0x235b6904e8afe8cd73a5a698985d6b8502926b61) | [Balloons](https://sepolia.etherscan.io/address/0xcf309618827f91c6505b1bee50c4682b8921ad1c) |
 
-> [!NOTE]
-> **Tokenization** trên Vercel hiện chỉ có địa chỉ `YourCollectible` trên mạng cục bộ (chain ID `31337`). Hợp đồng Sepolia đã được triển khai và có trong [cấu hình của repo](challenge-tokenization/packages/nextjs/contracts/deployedContracts.ts#L675-L677). Để tương tác với hợp đồng này, hãy [chạy giao diện từ mã nguồn](#chạy-và-kiểm-thử) và kết nối ví với Sepolia.
-
 ## Các file đã triển khai hoặc chỉnh sửa
 
 ### Tokenization
