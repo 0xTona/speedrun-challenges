@@ -1,0 +1,11 @@
+# Local environment and signing files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+keystores/
+.vercel/
+
+# Keep the latest public deployment record for each challenge.
+**/packages/foundry/broadcast/**/run-[0-9]*.json

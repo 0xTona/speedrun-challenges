@@ -1,0 +1,45 @@
+[submodule "challenge-crowdfunding/packages/foundry/lib/forge-std"]
+	path = challenge-crowdfunding/packages/foundry/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "challenge-crowdfunding/packages/foundry/lib/openzeppelin-contracts"]
+	path = challenge-crowdfunding/packages/foundry/lib/openzeppelin-contracts
+	url = https://github.com/OpenZeppelin/openzeppelin-contracts
+[submodule "challenge-crowdfunding/packages/foundry/lib/solidity-bytes-utils"]
+	path = challenge-crowdfunding/packages/foundry/lib/solidity-bytes-utils
+	url = https://github.com/gnsps/solidity-bytes-utils
+[submodule "challenge-dex/packages/foundry/lib/forge-std"]
+	path = challenge-dex/packages/foundry/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "challenge-dex/packages/foundry/lib/openzeppelin-contracts"]
+	path = challenge-dex/packages/foundry/lib/openzeppelin-contracts
+	url = https://github.com/OpenZeppelin/openzeppelin-contracts
+[submodule "challenge-dex/packages/foundry/lib/solidity-bytes-utils"]
+	path = challenge-dex/packages/foundry/lib/solidity-bytes-utils
+	url = https://github.com/gnsps/solidity-bytes-utils
+[submodule "challenge-dice-game/packages/foundry/lib/forge-std"]
+	path = challenge-dice-game/packages/foundry/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "challenge-dice-game/packages/foundry/lib/openzeppelin-contracts"]
+	path = challenge-dice-game/packages/foundry/lib/openzeppelin-contracts
+	url = https://github.com/OpenZeppelin/openzeppelin-contracts
+[submodule "challenge-dice-game/packages/foundry/lib/solidity-bytes-utils"]
+	path = challenge-dice-game/packages/foundry/lib/solidity-bytes-utils
+	url = https://github.com/gnsps/solidity-bytes-utils
+[submodule "challenge-token-vendor/packages/foundry/lib/forge-std"]
+	path = challenge-token-vendor/packages/foundry/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "challenge-token-vendor/packages/foundry/lib/openzeppelin-contracts"]
+	path = challenge-token-vendor/packages/foundry/lib/openzeppelin-contracts
+	url = https://github.com/OpenZeppelin/openzeppelin-contracts
+[submodule "challenge-token-vendor/packages/foundry/lib/solidity-bytes-utils"]
+	path = challenge-token-vendor/packages/foundry/lib/solidity-bytes-utils
+	url = https://github.com/gnsps/solidity-bytes-utils
+[submodule "challenge-tokenization/packages/foundry/lib/forge-std"]
+	path = challenge-tokenization/packages/foundry/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "challenge-tokenization/packages/foundry/lib/openzeppelin-contracts"]
+	path = challenge-tokenization/packages/foundry/lib/openzeppelin-contracts
+	url = https://github.com/OpenZeppelin/openzeppelin-contracts
+[submodule "challenge-tokenization/packages/foundry/lib/solidity-bytes-utils"]
+	path = challenge-tokenization/packages/foundry/lib/solidity-bytes-utils
+	url = https://github.com/gnsps/solidity-bytes-utils
