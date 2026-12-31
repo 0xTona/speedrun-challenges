@@ -43,3 +43,12 @@
 [submodule "challenge-tokenization/packages/foundry/lib/solidity-bytes-utils"]
 	path = challenge-tokenization/packages/foundry/lib/solidity-bytes-utils
 	url = https://github.com/gnsps/solidity-bytes-utils
+[submodule "challenge-oracles/packages/foundry/lib/forge-std"]
+	path = challenge-oracles/packages/foundry/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "challenge-oracles/packages/foundry/lib/openzeppelin-contracts"]
+	path = challenge-oracles/packages/foundry/lib/openzeppelin-contracts
+	url = https://github.com/OpenZeppelin/openzeppelin-contracts
+[submodule "challenge-oracles/packages/foundry/lib/solidity-bytes-utils"]
+	path = challenge-oracles/packages/foundry/lib/solidity-bytes-utils
+	url = https://github.com/gnsps/solidity-bytes-utils
